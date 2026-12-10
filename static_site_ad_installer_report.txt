@@ -1,0 +1,42 @@
+UPDATED: arsip.html | Adsterra=False Histats=True
+UPDATED: google7ac6b2163b211e42.html | Adsterra=False Histats=True
+EXCLUDED: index.html
+UPDATED: page-2.html | Adsterra=False Histats=True
+UPDATED: artikel\574-mugshots-understanding-the-digital-archive-and-public-access.html | Adsterra=False Histats=True
+UPDATED: artikel\mastering-the-olymp-trade-application-a-comprehensive-guide-for-traders.html | Adsterra=False Histats=True
+UPDATED: artikel\olymp-trade-bonus-proven-strategies-to-maximize-your-trading-capital.html | Adsterra=False Histats=True
+UPDATED: artikel\olymp-trade-india-a-complete-guide-for-successful-online-trading.html | Adsterra=False Histats=True
+UPDATED: artikel\olymp-trade-login-a-simple-guide-for-secure-access.html | Adsterra=False Histats=True
+UPDATED: artikel\olymp-trade-trade-a-complete-guide-to-mastering-online-trading.html | Adsterra=False Histats=True
+UPDATED: artikel\olympe-trad-the-complete-guide-to-mastering-trading-efficiency.html | Adsterra=False Histats=True
+UPDATED: artikel\olymptrade-customer-care-number-and-support-options-a-complete-guide.html | Adsterra=False Histats=True
+UPDATED: artikel\olymptrade-real-or-fake-an-honest-review-for-online-traders.html | Adsterra=False Histats=True
+UPDATED: artikel\wd-olymp-trade-strategy-master-financial-markets-with-ease.html | Adsterra=False Histats=True
+UPDATED: kategori\bonus-guide.html | Adsterra=False Histats=True
+UPDATED: kategori\customer-support.html | Adsterra=False Histats=True
+UPDATED: kategori\data-privacy.html | Adsterra=False Histats=True
+UPDATED: kategori\digital-archives.html | Adsterra=False Histats=True
+UPDATED: kategori\digital-trading.html | Adsterra=False Histats=True
+UPDATED: kategori\finance.html | Adsterra=False Histats=True
+UPDATED: kategori\financial-markets.html | Adsterra=False Histats=True
+UPDATED: kategori\financial-services.html | Adsterra=False Histats=True
+UPDATED: kategori\forex-trading.html | Adsterra=False Histats=True
+UPDATED: kategori\forex.html | Adsterra=False Histats=True
+UPDATED: kategori\investing-tips.html | Adsterra=False Histats=True
+UPDATED: kategori\investing.html | Adsterra=False Histats=True
+UPDATED: kategori\investment.html | Adsterra=False Histats=True
+UPDATED: kategori\legal-information.html | Adsterra=False Histats=True
+UPDATED: kategori\mobile-apps.html | Adsterra=False Histats=True
+UPDATED: kategori\olymp-trade-india.html | Adsterra=False Histats=True
+UPDATED: kategori\olymp-trade.html | Adsterra=False Histats=True
+UPDATED: kategori\olymptrade.html | Adsterra=False Histats=True
+UPDATED: kategori\online-trading.html | Adsterra=False Histats=True
+UPDATED: kategori\public-records.html | Adsterra=False Histats=True
+UPDATED: kategori\technical-analysis.html | Adsterra=False Histats=True
+UPDATED: kategori\trading-2.html | Adsterra=False Histats=True
+UPDATED: kategori\trading-strategy.html | Adsterra=False Histats=True
+UPDATED: kategori\trading-tutorials.html | Adsterra=False Histats=True
+UPDATED: kategori\trading.html | Adsterra=False Histats=True
+UPDATED: kategori\wd-strategy.html | Adsterra=False Histats=True
+
+HTML seen: 40 | Adsterra added: 0 | Histats added: 39 | skipped: 1 | errors: 0 | files copied: 42
